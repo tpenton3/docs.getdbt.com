@@ -51,7 +51,7 @@
     "react-tooltip": "^4.2.21",
     "rehype-katex": "^7.0.1",
     "remark-math": "^3.0.1",
-    "sanitize-html": "^2.8.0",
+    "sanitize-html": "^2.18.2",
     "slugify": "^1.6.1",
     "styled-components": "5.3.3",
     "swiper": "^8.4.3",
